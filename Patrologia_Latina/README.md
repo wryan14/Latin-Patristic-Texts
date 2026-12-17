@@ -216,6 +216,9 @@ This catalog lists all translated works organized by author. Each entry includes
 
 ## Faustus of Riez
 
+**On the Holy Spirit, Book II** (*De Spiritu sancto, liber II*) — Vol. 62 [5th century]
+  [Blog](https://bibliothecarius-modernus.github.io/2026/12/de-spiritu-sancto-liber-ii-faustus-of-riez/) | [Archive](https://archive.org/details/on-the-holy-spirit-book-ii) | [YouTube](https://www.youtube.com/watch?v=ndYUTCHhtSc) | [GitHub](vol_62/Faustus%20of%20Riez%20-%20On%20the%20Holy%20Spirit%2C%20Book%20II)
+
 **On the Holy Spirit, Book I** (*De Spiritu sancto, liber I*) — Vol. 62 [5th century] · pl062-901
   [Blog](https://bibliothecarius-modernus.github.io/2026/12/de-spiritu-sancto-liber-i-faustus-of-riez/) | [Archive](https://archive.org/details/on-the-holy-spirit-book-i) | [YouTube](https://www.youtube.com/watch?v=K4Ogk0t8jsw) | [GitHub](vol_62/Faustus%20of%20Riez%20-%20On%20the%20Holy%20Spirit%2C%20Book%20I)
 
